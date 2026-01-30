@@ -1,12 +1,12 @@
 {
-	"name": "mcp-sqlite-tools",
+	"name": "@iflow-mcp/spences10-mcp-sqlite-tools",
 	"version": "0.0.16",
 	"description": "MCP server for local SQLite database operations",
 	"type": "module",
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",
 	"bin": {
-		"mcp-sqlite-tools": "./dist/index.js"
+		"iflow-mcp-spences10-mcp-sqlite-tools": "./dist/index.js"
 	},
 	"files": [
 		"dist",
